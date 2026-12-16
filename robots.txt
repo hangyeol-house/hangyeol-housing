@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hangyeol-house.github.io/hangyeol-housing/sitemap.xml
